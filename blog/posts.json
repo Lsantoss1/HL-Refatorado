@@ -1,0 +1,29 @@
+[
+  {
+    "id": "post-1",
+    "title": "BIM: Transformando Projetos de Engenharia",
+    "date": "2025-11-10",
+    "summary": "Como o BIM otimiza projetos, reduz retrabalhos e melhora colaboração entre equipes.",
+    "img": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200",
+    "content": "<p>O Building Information Modeling (BIM) já é uma realidade em grandes escritórios de engenharia. Com ele, é possível integrar disciplinas, detectar conflitos e planejar a obra de forma mais eficiente.</p><p>Exemplos de aplicação incluem coordenação entre estruturas e instalações prediais, cronogramas 4D e estimativas mais precisas de materiais.</p>",
+    "tags": ["tecnologia","bim"]
+  },
+  {
+    "id": "post-2",
+    "title": "Concreto Autoadensável: Vantagens em Obras Complexas",
+    "date": "2025-10-05",
+    "summary": "Entenda as vantagens do concreto autoadensável e suas aplicações em formas complexas.",
+    "img": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200",
+    "content": "<p>O concreto autoadensável permite preenchimento sem necessidade de vibração, reduzindo mão de obra e melhorando o acabamento em peças com armaduras densas.</p>",
+    "tags": ["inovação","materiais"]
+  },
+  {
+    "id": "post-3",
+    "title": "Construção Sustentável: Estratégias para 2026",
+    "date": "2025-09-20",
+    "summary": "Práticas sustentáveis para reduzir impacto ambiental em projetos de engenharia.",
+    "img": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=1200",
+    "content": "<p>Adotar materiais reciclados, otimizar demandas energéticas e projetar com foco na vida útil são passos essenciais para a sustentabilidade na construção.</p>",
+    "tags": ["sustentabilidade","práticas"]
+  }
+]

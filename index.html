@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- 
+    INÍCIO DA SEÇÃO HEAD
+    Esta seção contém metadados importantes sobre a página, links para fontes e folhas de estilo (CSS).
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- DESCRIÇÃO DO SITE (IMPORTANTE PARA SEO): Altere o 'content' para mudar o texto que aparece nos resultados de busca do Google. -->
+    <meta name="description"
+        content="Empresa de engenharia civil especializada em projetos estruturais, fundações e laudos técnicos.">
+    <!-- TÍTULO DA PÁGINA: Altere o texto abaixo para mudar o título que aparece na aba do navegador. -->
+    <title>HL Soluções em Engenharia</title>
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo_vibrante.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="img/logo_vibrante.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<!-- FIM DA SEÇÃO HEAD -->
+
+<body>
+    <!-- 
+        TELA DE CARREGAMENTO (LOADING)
+        Esta é a animação que aparece enquanto o site carrega.
+        Para alterar o texto, modifique o conteúdo dentro da tag <p>.
+    -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-icon"></div>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- 
+        BARRA DE NAVEGAÇÃO (MENU)
+        Esta seção contém o logo e os links de navegação do site.
+    -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- LOGO: Para alterar o ícone, troque a classe "fas fa-hard-hat". Para alterar o nome, modifique o texto dentro de <span>. -->
+                <div class="logo">
+                    <img src="img/logo_vibrante.png" alt="HL Projetos">
+                </div>
+
+                <!-- 
+                    LINKS DO MENU: Cada "<li>" é um item do menu.
+                    - Para alterar o nome de um link, mude o texto dentro da tag <a> (ex: "Início").
+                    - O "href" (ex: "#home") indica para qual seção da página o link aponta.
+                -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <!-- <li><a href="#projects" class="nav-link">Projetos</a></li> -->
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 
+        SEÇÃO HERO (BANNER PRINCIPAL)
+        Esta é a primeira seção que o visitante vê. Contém o título principal e um botão de chamada para ação.
+    -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <!-- SLOGAN/TAGLINE: Altere o texto dentro de <span class="hero-tagline-text">. -->
+                <div class="hero-tagline">
+                    <span class="hero-tagline-line"></span>
+                    <span class="hero-tagline-text">Segurança em cada traço, excelência em cada etapa.</span>
+                </div>
+                <!-- TÍTULO PRINCIPAL: Altere os textos dentro dos spans para mudar o título. -->
+                <h1 class="hero-title">
+                    <span class="hero-title-solid">Planejamento</span>
+                    <span class="hero-title-liquid" data-text="Sólido">Sólido</span>
+                    <!-- BOTÃO: Para alterar o texto, mude o conteúdo de <span>. Para mudar o link, altere o "href". -->
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-hero">
+                            <span>Nossos Serviços</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- 
+        SEÇÃO SOBRE NÓS (ABOUT)
+        Aqui você apresenta a empresa. Pode alterar títulos, parágrafos, lista de diferenciais e a imagem.
+        O atributo "data-aos" controla a animação de surgimento do elemento.
+    -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Quem Somos</span>
+                <h2 class="section-title">Nossa Proposta</h2>
+                <p class="section-subtitle">Compromisso com qualidade e excelência em cada projeto</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <!-- TÍTULO E PARÁGRAFOS: Altere os textos dentro de <h3> e <p> para descrever sua empresa. -->
+                    <h3>Sua obra merece a base sólida que apenas a experiência e dedicação podem oferecer</h3>
+                    <p>
+                        Somos uma empresa de engenharia civil comprometida com a qualidade e segurança em cada projeto
+                        que desenvolvemos. Nossa atuação é focada em três áreas essenciais da engenharia estrutural,
+                        oferecendo soluções personalizadas para suas necessidades.
+                    </p>
+                    <p>
+                        Entregamos qualidade técnica, atendimento personalizado e compromisso com prazos, construindo
+                        uma relação de confiança com nossos clientes desde o primeiro contato.
+                    </p>
+
+                    <!-- LISTA DE CARACTERÍSTICAS: Altere o texto dentro de cada <span> para mudar os itens da lista. -->
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-drafting-compass"></i>
+                            <span>Projetos Estruturais completos</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Projeto de Fundações adequado ao solo</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Laudos Técnicos e vistorias especializadas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-hard-hat"></i>
+                            <span>Gestão e coordenação de obras</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image" data-aos="fade-left" data-parallax>
+                    <!-- IMAGEM DA SEÇÃO: Para trocar a imagem, altere o link no atributo "src" da tag <img>. -->
+                    <div class="image-wrapper">
+                        <video class="project-video" autoplay muted loop playsinline poster="img/h1_hero.jpg">
+                            <source src="img/vid_projeto.mp4" type="video/mp4">
+                            Seu navegador não suporta reprodução de vídeo.
+                        </video>
+                        <div class="image-overlay">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Equipe: fotos e descrições de dois engenheiros -->
+        <div class="team-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Nossa Equipe</span>
+                    <h2 class="section-title">Engenheiros</h2>
+                </div>
+
+                <div class="team-grid">
+                    <div class="team-member" data-aos="fade-right">
+                        <div class="team-photo">
+                            <img src="img/eng_henrique.jpg" alt=" Henrique Lázaro">
+                        </div>
+                        <div class="team-info">
+                            <span class="team-role">Engenheiro Responsável</span>
+                            <h4>Henrique Lázaro</h4>
+                            <p>Engenheiro Civil com atuação desde 2018, especializado em Projetos Estruturais e Gestão
+                                de Obras.</p><br>
+
+                            <p>Sua experiência prática em coordenação de obras oferece uma visão única para criar
+                                projetos que são não apenas seguros (em conformidade com as normas vigentes), mas também
+                                altamente otimizados, eficientes e de fáceis de execução em campo.</p><br>
+
+                            <p>Tem como objetivo entregar soluções de engenharia que unam excelência técnica e
+                                responsabilidade, garantindo o melhor resultado e custo-benefício para o seu
+                                empreendimento.</p>
+                        </div>
+                    </div>
+
+                    <!-- <div class="team-member" data-aos="fade-left">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?w=800&auto=format&fit=crop&q=80"
+                                alt="Carlos Silva">
+                        </div>
+                        <div class="team-info">
+                            <span class="team-role">Engenheiro Estrutural</span>
+                            <h4>Carlos Silva</h4>
+                            <p>Atua em cálculo estrutural e dimensionamento, oferecendo soluções seguras, eficientes e
+                                alinhadas às normas técnicas.</p>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 
+        SEÇÃO DE SERVIÇOS
+        Apresenta os serviços oferecidos. Cada "service-card" é um serviço.
+        Você pode adicionar, remover ou editar cada card.
+    -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">O Que Fazemos</span>
+                <h2 class="section-title">Nossos Serviços</h2>
+                <p class="section-subtitle">Soluções completas em engenharia civil para seu projeto</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- 
+                    CARD DE SERVIÇO EM DESTAQUE: A classe "featured" dá destaque a este card.
+                    - Ícone: Altere a classe em <i class="..."> (ex: "fas fa-drafting-compass").
+                    - Título: Altere o texto em <h3>.
+                    - Descrição: Altere o texto em <p>.
+                    - Itens da lista: Altere o texto em cada <li>. -->
+                <div class="service-card featured bg-image" data-aos="fade-up" data-aos-delay="200"
+                    style="background-image: url('img/projetos_estruturais.png');">
+                    <div class="featured-badge">Mais Procurado</div>
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Projetos Estruturais</h3>
+                    <p>
+                        Desenvolvimento completo de projetos estruturais para edificações
+                        residenciais, comerciais e industriais com precisão e segurança.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Dimensionamento estrutural</li>
+                        <li><i class="fas fa-check"></i> Modelagem 3D avançada</li>
+                        <li><i class="fas fa-check"></i> Análise de cargas</li>
+                        <li><i class="fas fa-check"></i> Memorial de cálculo</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Saiba Mais <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- CARD DE SERVIÇO PADRÃO: Edite da mesma forma que o card em destaque. -->
+                <div class="service-card bg-image" data-aos="fade-up" data-aos-delay="400"
+                    style="background-image: url('img/fundacoes_contencoes.png');">
+                    <div class="service-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Projeto de Fundações</h3>
+                    <p>
+                        Projetos de fundações adequados às características do solo e
+                        às necessidades específicas da sua obra.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Estudo de solo</li>
+                        <li><i class="fas fa-check"></i> Fundações rasas e profundas</li>
+                        <li><i class="fas fa-check"></i> Contenções</li>
+                        <li><i class="fas fa-check"></i> Otimização de custos</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Saiba Mais <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- CARD DE SERVIÇO PADRÃO: Edite da mesma forma que o card em destaque. -->
+                <div class="service-card bg-image" data-aos="fade-up" data-aos-delay="400"
+                    style="background-image: url('img/laudo_tecnico.png');">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Laudos Técnicos</h3>
+                    <p>
+                        Elaboração de laudos técnicos especializados para avaliação
+                        e regularização de edificações.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check"></i> Vistoria técnica</li>
+                        <li><i class="fas fa-check"></i> Laudo de inspeção predial</li>
+                        <li><i class="fas fa-check"></i> Parecer técnico</li>
+                        <li><i class="fas fa-check"></i> ART/RRT</li>
+                    </ul>
+                    <a href="#contact" class="service-link">
+                        Saiba Mais <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SEÇÃO DE DIFERENCIAIS
+        Mostra os pontos fortes da empresa em formato de grade.
+        Cada "differential-card" é um item.
+    -->
+    <section class="differentials section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Por Que Nos Escolher</span>
+                <h2 class="section-title">O Que Nos Diferencia</h2>
+            </div>
+
+            <div class="differentials-grid">
+                <!-- 
+                    CARD DE DIFERENCIAL:
+                    - Ícone: Altere a classe do <i> (ex: "fas fa-shield-alt").
+                    - Título: Altere o texto em <h3>.
+                    - Descrição: Altere o texto em <p>. -->
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="differential-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Qualidade e Segurança</h3>
+                    <p>Foco total na qualidade e segurança dos projetos</p>
+                </div>
+
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="differential-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Atendimento Próximo</h3>
+                    <p>Comunicação transparente e atendimento personalizado</p>
+                </div>
+
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="differential-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Soluções Personalizadas</h3>
+                    <p>Projetos desenvolvidos sob medida para cada cliente</p>
+                </div>
+
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="differential-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Compromisso com Prazos</h3>
+                    <p>Entrega pontual e respeito aos orçamentos acordados</p>
+                </div>
+
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="differential-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Equipe Qualificada</h3>
+                    <p>Profissionais dedicados em constante atualização técnica</p>
+                </div>
+
+                <div class="differential-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="differential-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Excelência Comprovada</h3>
+                    <p>Anos de experiência e projetos de sucesso</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SEÇÃO DE PROJETOS (PORTFÓLIO)
+        Galeria de projetos realizados, com filtros por categoria.
+        O JavaScript controla a filtragem e a abertura dos detalhes (modal).
+    -->
+    <!-- <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Portfólio</span>
+                <h2 class="section-title">Projetos Realizados</h2>
+                <p class="section-subtitle">Conheça alguns dos nossos trabalhos</p>
+            </div> -->
+
+    <!-- BOTÕES DE FILTRO: O atributo "data-filter" deve corresponder ao "data-category" dos projetos. -->
+    <!-- <div class="projects-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="residential">Residencial</button>
+                <button class="filter-btn" data-filter="commercial">Comercial</button>
+                <button class="filter-btn" data-filter="industrial">Industrial</button>
+            </div>
+
+            <div class="projects-grid"> -->
+    <!-- 
+                    CARD DE PROJETO:
+                    - Categoria: Altere "data-category" para a categoria correta (ex: "residential").
+                    - Imagem: Altere o link no "src" da tag <img>.
+                    - Título e Descrição: Altere os textos em <h3> e <p>.
+                    - Modal: O `onclick="openProjectModal('project1')"` abre uma janela com detalhes. O conteúdo do modal é gerenciado via JavaScript.
+                -->
+    <!-- <div class="project-card" data-category="residential" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
+                            alt="Projeto Residencial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Casa Alto Padrão</h3>
+                                <p>Projeto estrutural completo</p>
+                                <button class="btn-view" onclick="openProjectModal('project1')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="commercial" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+                            alt="Projeto Comercial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Edifício Comercial</h3>
+                                <p>Estrutura e fundações</p>
+                                <button class="btn-view" onclick="openProjectModal('project2')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="industrial" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600"
+                            alt="Projeto Industrial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Galpão Industrial</h3>
+                                <p>Estrutura metálica</p>
+                                <button class="btn-view" onclick="openProjectModal('project3')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600"
+                            alt="Projeto Residencial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Condomínio Residencial</h3>
+                                <p>Múltiplas unidades</p>
+                                <button class="btn-view" onclick="openProjectModal('project4')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="commercial" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600"
+                            alt="Projeto Comercial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Centro Empresarial</h3>
+                                <p>Projeto estrutural e fundações</p>
+                                <button class="btn-view" onclick="openProjectModal('project5')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600"
+                            alt="Projeto Residencial">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Residência de Luxo</h3>
+                                <p>Arquitetura moderna</p>
+                                <button class="btn-view" onclick="openProjectModal('project6')">
+                                    <i class="fas fa-eye"></i> Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- 
+        SEÇÃO DE NOTÍCIAS
+        Exibe as últimas notícias ou artigos do blog, com filtros.
+        Similar à seção de projetos, com cards e modais.
+    -->
+    <section class="news section" id="news">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Mantenha-se Informado</span>
+                <h2 class="section-title">Notícias sobre Engenharia</h2>
+                <p class="section-subtitle">As últimas novidades do setor</p>
+            </div>
+
+            <!-- Prévia simplificada: filtros removidos do index (usar o blog para explorar por tags) -->
+
+            <div class="news-grid" id="newsGrid">
+                <!-- As prévias de posts serão carregadas dinamicamente a partir de "blog/posts.json" -->
+            </div>
+
+            <div class="news-load-more" data-aos="fade-up">
+                <a href="blog.html" class="btn btn-outline">
+                    <i class="fas fa-newspaper"></i> Ver o Blog (todas as notícias)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SEÇÃO DE CONTATO
+        Contém as informações de contato da empresa e um formulário.
+        A submissão do formulário é gerenciada pelo JavaScript.
+    -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Fale Conosco</span>
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Estamos prontos para atender seu projeto</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <!-- TEXTOS INTRODUTÓRIOS: Altere o conteúdo de <h3> e <p>. -->
+                    <h3>Vamos Conversar?</h3>
+                    <p>
+                        Estamos à disposição para esclarecer dúvidas e apresentar soluções
+                        personalizadas para o seu projeto.
+                    </p>
+
+                    <div class="contact-details">
+                        <!-- DETALHES DE CONTATO: Altere os textos dentro das tags <p> para cada item (Endereço, Telefone, etc.). -->
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Telefone / WhatsApp</h4>
+                                <p>(79) 9 9898-8115</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>E-mail</h4>
+                                <p>evertonhenriqueeng1@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horário</h4>
+                                <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LINKS DE REDES SOCIAIS: Altere o "#" no atributo "href" para o link correto de cada rede social. -->
+                    <div class="social-links">
+                        <a href="https://instagram.com/enghenriquelazaro_" class="social-link" target="_blank"
+                            rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5579998988115" class="social-link" target="_blank" rel="noopener"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left">
+                    <!-- 
+                        FORMULÁRIO DE CONTATO:
+                        A estrutura do formulário está aqui. A validação e o envio são feitos via JavaScript.
+                    -->
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Telefone *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Serviço de Interesse</label>
+                            <select id="service" name="service">
+                                <option value="">Selecione um serviço</option>
+                                <option value="estrutural">Projetos Estruturais</option>
+                                <option value="fundacoes">Projeto de Fundações</option>
+                                <option value="laudos">Laudos Técnicos</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+
+                    <!-- MENSAGEM DE SUCESSO: Esta mensagem aparece após o envio bem-sucedido do formulário. -->
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <h4>Mensagem Enviada!</h4>
+                        <p>Obrigado pelo contato. Responderemos em breve.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        RODAPÉ (FOOTER)
+        Contém informações de copyright, links rápidos e contatos.
+    -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- COLUNA 1: LOGO E REDES SOCIAIS -->
+                <div class="footer-col" data-aos="fade-up">
+                    <div class="footer-logo">
+                        <img src="img/logo_vibrante.png" alt="HL Projetos">
+                    </div>
+                    <p>
+                        Engenharia civil de excelência com compromisso, qualidade e segurança
+                        em cada projeto desenvolvido.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/enghenriquelazaro_" target="_blank" rel="noopener"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5579998988115" target="_blank" rel="noopener"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- COLUNA 2: LINKS RÁPIDOS - Altere os textos e os "href" conforme necessário. -->
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <!-- <li><a href="#projects">Projetos</a></li> -->
+                    </ul>
+                </div>
+
+                <!-- COLUNA 3: SERVIÇOS - Links para a seção de serviços. -->
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#services">Projetos Estruturais</a></li>
+                        <li><a href="#services">Projeto de Fundações</a></li>
+                        <li><a href="#services">Laudos Técnicos</a></li>
+                        <li><a href="#news">Notícias</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUNA 4: CONTATO - Informações resumidas de contato. -->
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> (79) 9 9898-8115</li>
+                        <li><i class="fas fa-envelope"></i> evertonhenriqueeng1@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PARTE INFERIOR DO RODAPÉ: Copyright e créditos. -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 HL Soluções em Engenharia - Todos os direitos reservados.</p>
+                <!-- <p>Desenvolvido com <i class="fas fa-heart"></i> para excelência em engenharia</p> -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO "VOLTAR AO TOPO" -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 
+        MODAIS (JANELAS POP-UP)
+        Estas são as estruturas das janelas que abrem para mostrar detalhes de projetos e notícias.
+        O conteúdo delas (dentro de "projectModalContent" e "newsModalContent") 
+        é geralmente preenchido dinamicamente pelo arquivo JavaScript (js/main.js).
+        Para alterar o conteúdo que aparece, você provavelmente precisará editar o arquivo JS.
+    -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="projectModalContent"></div>
+        </div>
+    </div>
+
+    <div class="modal" id="newsModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeNewsModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="newsModalContent"></div>
+        </div>
+    </div>
+
+    <!-- 
+        SCRIPTS
+        Carrega os arquivos JavaScript necessários para as animações (AOS) e 
+        funcionalidades interativas do site (main.js).
+    -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
